@@ -1,6 +1,8 @@
-# Boltzmann-AI
+# Boltzmann-SI
 
-Boltzmann-AI is Ehsan Roohi's research collection for rarefied gas dynamics. It brings together work on kinetic equations and learned models. Course materials are maintained in [FlowMLLab](https://github.com/Ehsan-Roohi/FlowMLLab).
+**Boltzmann Super Intelligence**
+
+Boltzmann-SI is Ehsan Roohi's research collection for rarefied gas dynamics. It brings together work on kinetic equations and learned models. Course materials are maintained in [FlowMLLab](https://github.com/Ehsan-Roohi/FlowMLLab).
 
 The first version includes an equilibrium benchmark, an ideal-gas normal shock relation from FlowMLLab and a catalog of two studies. Each study links to its original publication.
 
