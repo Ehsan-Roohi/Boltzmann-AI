@@ -53,12 +53,13 @@ footer{border-top:1px solid var(--line);display:flex;justify-content:space-betwe
 <h2>The remaining gap under the lid shrinks as the reference velocity grid is refined</h2>
 <p>The difference is concentrated in a thin layer below the lid, carried by molecules that leave the lid at grazing angles. The BGK PINN reaches a loss twenty times lower than the hard-sphere PINN, yet showed the same gap; refining the PINN's own velocity quadrature changes its moments by at most 0.0004 U. Refining the DVM velocity grid closes the gap:</p>
 <div class="scroll"><table>
-<thead><tr><th>DVM-BGK velocity grid</th><th>ρ</th><th>u<sub>x</sub></th><th>T</th><th>q<sub>x</sub></th><th>max |ρ|</th></tr></thead>
+<thead><tr><th>DVM-BGK velocity grid (96² cells)</th><th>ρ</th><th>u<sub>x</sub></th><th>T</th><th>q<sub>x</sub></th><th>max |ρ|</th></tr></thead>
 <tbody>
-<tr><td>48³</td><td>0.0060</td><td>0.0044</td><td>0.0020</td><td>0.0053</td><td>0.022</td></tr>
-<tr><td>64³</td><td>0.0041</td><td>0.0033</td><td>0.0013</td><td>0.0032</td><td>0.016</td></tr>
+<tr><td>48³</td><td>0.0060</td><td>0.0040</td><td>0.0020</td><td>0.0049</td><td>0.022</td></tr>
+<tr><td>64³</td><td>0.0043</td><td>0.0034</td><td>0.0014</td><td>0.0030</td><td>0.015</td></tr>
+<tr><td>80³</td><td>0.0037</td><td>0.0032</td><td>0.0011</td><td>0.0020</td><td>0.011</td></tr>
 </tbody></table></div>
-<p class="muted">rms of PINN − DVM in the layer y &gt; 0.85, units of U. A 48³ / 64³ / 80³ sequence at fixed space and a 64³ hard-sphere reference are in progress.</p>
+<p class="muted">rms of PINN − DVM in the layer y &gt; 0.85, units of U, at fixed space (96² cells; the remaining 0.002 elsewhere is the 96² spatial error). The gap falls monotonically as the reference velocity grid is refined. A 64³ hard-sphere reference is in progress.</p>
 </section>
 
 <section>
