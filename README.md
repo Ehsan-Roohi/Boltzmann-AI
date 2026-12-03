@@ -1,5 +1,7 @@
 # Boltzmann-SI
 
+**This is the legacy Boltzmann-AI repository.** The current site and research source are maintained at [Boltzmann-SI](https://github.com/Ehsan-Roohi/Boltzmann-SI). Visit the [website](https://ehsan-roohi.github.io/Boltzmann-SI/) or [cavity research page](https://ehsan-roohi.github.io/Boltzmann-SI/cavity/). Old website links redirect to the matching new pages. Please make future site updates in the Boltzmann-SI repository.
+
 **Boltzmann Super Intelligence**
 
 Boltzmann-SI is Ehsan Roohi's research collection for rarefied gas dynamics. It brings together work on kinetic equations and learned models. Course materials are maintained in [FlowMLLab](https://github.com/Ehsan-Roohi/FlowMLLab).
